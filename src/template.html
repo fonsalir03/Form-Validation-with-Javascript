@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form id="form" novalidate>
+      <div class="form-input">
+        <label for="email">email:</label>
+        <input name="email" type="email" id="email-input" />
+        <span class="error-msg" id="email-error"></span>
+      </div>
+
+      <div class="form-input">
+        <label for="country">country:</label>
+        <input name="country" type="text" id="country-input" list="countries" />
+        <datalist id="countries"> </datalist>
+        <span class="error-msg" id="country-error"></span>
+      </div>
+
+      <div class="form-input" hidden="true">
+        <label for="postal-code">postal code:</label>
+        <input name="postal-code" type="text" id="postal-code-input" />
+        <span class="error-msg" id="postal-error"></span>
+      </div>
+
+      <div class="form-input">
+        <label for="password">password:</label>
+        <input name="password" type="password" id="password-input" />
+        <span class="error-msg" id="pw-error"></span>
+      </div>
+
+      <div class="form-input" hidden="true">
+        <label for="password-confirm">confirm password:</label>
+        <input
+          name="password-confirm"
+          type="password"
+          id="password-confirmation"
+        />
+        <span class="error-msg" id="pw-confirm-error"></span>
+      </div>
+      <button id="btn" type="button">SUBMIT</button>
+    </form>
+  </body>
+</html>

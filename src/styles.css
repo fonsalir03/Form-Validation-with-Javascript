@@ -1,0 +1,12 @@
+body {
+  background-color: antiquewhite;
+}
+.form-input input {
+  border-color: blue;
+}
+.form-input input:invalid {
+  border-color: red;
+}
+.form-input input:valid {
+  border-color: green;
+}
